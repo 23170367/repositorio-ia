@@ -1,3 +1,5 @@
+https://github.com/user-attachments/assets/5ba152f8-b539-4eea-8bff-b1425b726bad
+
 # Proyecto de Clasificación Facial con CNN
 
 Sistema de reconocimiento facial en tiempo real utilizando una Red Neuronal Convolucional (CNN), desarrollado con Python, TensorFlow/Keras, OpenCV y MediaPipe.
