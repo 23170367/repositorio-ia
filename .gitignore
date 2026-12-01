@@ -1,14 +1,16 @@
+# Entorno virtual y caché de Python / Jupyter
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 08-CNN-clasificacion-rostros
 dataset/
-**/dataset/
-
 face_landmarker.task
-**/face_landmarker.task
-
 modelo_facial.keras
-**/modelo_facial.keras
-
 modelo_facial_finetuned.keras
-**/modelo_facial_finetuned.keras
-
 clases.json
-**/clases.json
+
+# 09-proyecto-portarretrato
+LivePortrait/
+_tmp_*.png
