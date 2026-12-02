@@ -4,6 +4,14 @@ https://github.com/user-attachments/assets/5ba152f8-b539-4eea-8bff-b1425b726bad
 
 Sistema de reconocimiento facial en tiempo real utilizando una Red Neuronal Convolucional (CNN), desarrollado con Python, TensorFlow/Keras, OpenCV y MediaPipe.
 
+## Integrantes del equipo
+
+| Nombre | Número de control |
+| :--- | :---: |
+| **Angelo Aaron Vergara Jacobo** | `23170367` |
+| **Diego Francisco Martinez Lopez** | `23170232` |
+| **Omar Ernesto Rodriguez Gamez** | `23170309` |
+
 ## Estructura del Proyecto
 
 - `captura_rostros.py`: Script para captura, alineación estricta en proporción 1:1 y filtrado de rostros en tiempo real.
