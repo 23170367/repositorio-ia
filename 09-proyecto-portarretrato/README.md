@@ -1,3 +1,5 @@
+https://github.com/user-attachments/assets/d0debaf2-478c-43b6-93e0-36070c798ed7
+
 # Portarretrato Digital con IA
 
 Pipeline automático en Python que transforma fotografías estáticas en retratos animados combinando **FLUX.2-klein-4B** (restauración y estilización) con **LivePortrait** (animación facial guiada por video).
